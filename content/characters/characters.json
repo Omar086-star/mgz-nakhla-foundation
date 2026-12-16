@@ -1,0 +1,66 @@
+
+[
+  {
+    "id": "kanuna",
+    "name": "كانونة",
+    "field": "الاستكشاف",
+    "image": "/images/characters/kanuna.png",
+    "description": "رفيقة صغيرة تحب اكتشاف العالم من حولها."
+  },
+  {
+    "id": "furat",
+    "name": "فراتي صاحب السؤال",
+    "field": "الأسئلة والمعرفة",
+    "image": "/images/characters/furat.png",
+    "description": "فضوليّ دائماً، يؤمن أن السؤال بداية كل معرفة."
+  },
+  {
+    "id": "reda",
+    "name": "رضا ساعي البريد",
+    "field": "القصص والمجتمع",
+    "image": "/images/characters/reda.png",
+    "description": "يحمل الرسائل والحكايات إلى أصدقائه."
+  },
+  {
+    "id": "chemist",
+    "name": "الكيميائي الصغير",
+    "field": "الكيمياء",
+    "image": "/images/characters/chemist.png",
+    "description": "يجرّب ويتعلّم عن عالم المواد والتفاعلات."
+  },
+  {
+    "id": "physicist",
+    "name": "الفيزيائية الصغيرة",
+    "field": "الفيزياء",
+    "image": "/images/characters/physicist.png",
+    "description": "تبحث عن قوانين الحركة والضوء والطاقة."
+  },
+  {
+    "id": "programmer",
+    "name": "المبرمج الصغير",
+    "field": "البرمجة",
+    "image": "/images/characters/programmer.png",
+    "description": "يحب حلّ المشكلات وبناء أفكار جديدة."
+  },
+  {
+    "id": "doctor",
+    "name": "الطبيب سنان",
+    "field": "الصحة والعلوم",
+    "image": "/images/characters/doctor.png",
+    "description": "يشارك أصدقاءه معلومات مبسطة عن العلوم والصحة."
+  },
+  {
+    "id": "amal-farah",
+    "name": "أمل وفرح",
+    "field": "التعلّم والإبداع",
+    "image": "/images/characters/amal-farah.png",
+    "description": "تتعلمان معاً بالملاحظة والخيال والتجربة."
+  },
+  {
+    "id": "biologist",
+    "name": "عالمة الأحياء الصغيرة",
+    "field": "علم الأحياء والطبيعة",
+    "image": "/images/characters/biologist.png",
+    "description": "تحب استكشاف عالم الكائنات الحية والنباتات والحيوانات، والتعرف على أسرار الطبيعة والتنوع الحيوي وأهمية المحافظة على البيئة."
+  }
+]

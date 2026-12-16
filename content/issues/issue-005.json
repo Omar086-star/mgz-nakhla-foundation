@@ -1,0 +1,25 @@
+{
+  "id": "issue-005",
+  "number": 5,
+  "slug": "issue-005",
+  "title": "مغامرة في عالم الطبيعة",
+  "date": "2027-01-01",
+  "year": 2027,
+  "cover": "",
+  "pdf": "",
+  "description": "اكتشفوا جمال الطبيعة وأسرارها في مغامرة مليئة بالأسئلة والملاحظات والأفكار التي تشجع الأطفال على التعلّم والإبداع.",
+  "language": "ar",
+  "pages": null,
+  "featured": false,
+  "translations": {
+    "en": {
+      "title": "An Adventure into the Natural World",
+      "description": "Discover the beauty and secrets of nature in an adventure full of questions, observations, and ideas that encourage children to learn and create."
+    },
+    "fr": {
+      "title": "Une aventure au cœur de la nature",
+      "description": "Découvrez la beauté et les secrets de la nature à travers une aventure riche en questions, en observations et en idées qui encouragent les enfants à apprendre et à créer."
+    }
+  },
+  "published": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "resource-id",
+  "title": "عنوان المورد",
+  "thumbnail": "/images/activities/resource.webp",
+  "shortDescription": "وصف المورد والفئة العمرية واللغة.",
+  "fileType": "PDF",
+  "file": "/downloads/resource.pdf",
+  "ageGroup": "",
+  "language": "ar",
+  "translations": {
+    "en": { "title": "", "shortDescription": "" },
+    "fr": { "title": "", "shortDescription": "" }
+  },
+  "published": false
+}

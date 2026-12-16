@@ -1,0 +1,15 @@
+{
+  "id": "member-id",
+  "name": "الاسم المعتمد للنشر",
+  "position": "المسمى الوظيفي",
+  "department": "هيئة التحرير",
+  "photo": "/images/team/member.webp",
+  "shortDescription": "نبذة مهنية قصيرة معتمدة.",
+  "order": 10,
+  "links": [],
+  "translations": {
+    "en": { "name": "", "position": "", "department": "", "shortDescription": "" },
+    "fr": { "name": "", "position": "", "department": "", "shortDescription": "" }
+  },
+  "published": false
+}

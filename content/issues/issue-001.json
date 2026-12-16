@@ -1,0 +1,17 @@
+
+{
+  "id": "issue-001",
+  "number": 1,
+  "slug": "issue-001",
+  "title": "مجلة 8 كانون للأطفال – العدد الأول",
+  "date": "2025-05-01",
+  "year": 2025,
+  "cover": "/images/covers/1.png",
+  "pdf": "/issues/issue-001.pdf",
+  "description": "العدد الأول من مجلة 8 كانون للأطفال",
+  "language": "ar",
+  "pages": 32,
+  "featured": false,
+  "published": true
+}
+  

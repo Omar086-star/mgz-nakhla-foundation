@@ -1,0 +1,18 @@
+{
+  "id": "project-id",
+  "slug": "project-slug",
+  "title": "اسم المشروع",
+  "cover": "/images/projects/project.webp",
+  "shortDescription": "وصف موجز معتمد",
+  "description": "التفاصيل والأهداف والفئة المستهدفة والأنشطة والمواقع والشركاء.",
+  "partners": [],
+  "startDate": "YYYY-MM-DD",
+  "endDate": null,
+  "status": "planned",
+  "gallery": [],
+  "translations": {
+    "en": { "title": "", "shortDescription": "", "description": "" },
+    "fr": { "title": "", "shortDescription": "", "description": "" }
+  },
+  "published": false
+}

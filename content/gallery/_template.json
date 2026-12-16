@@ -1,0 +1,14 @@
+{
+  "id": "album-id",
+  "title": "عنوان الألبوم",
+  "year": 2026,
+  "location": "الموقع المعتمد",
+  "project": "اسم المشروع إن وجد",
+  "cover": "/images/activities/photo.webp",
+  "images": [],
+  "translations": {
+    "en": { "title": "", "location": "" },
+    "fr": { "title": "", "location": "" }
+  },
+  "published": false
+}

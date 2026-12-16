@@ -1,0 +1,19 @@
+{
+  "id": "issue-004",
+  "number": 4,
+  "slug": "issue-004",
+  "title": "عنوان العدد",
+  "date": "2026-12-01",
+  "year": 2026,
+  "cover": "/images/covers/issue-004.webp",
+  "pdf": "/issues/issue-004.pdf",
+  "description": "وصف العدد",
+  "language": "ar",
+  "pages": null,
+  "featured": false,
+  "translations": {
+    "en": { "title": "", "description": "" },
+    "fr": { "title": "", "description": "" }
+  },
+  "published": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "عنوان النشاط",
+  "date": "YYYY-MM-DD",
+  "location": "المدينة أو الموقع",
+  "category": "جلسات القراءة",
+  "shortDescription": "وصف موجز",
+  "description": "الوصف الكامل",
+  "image": "/images/activities/activity-name.webp",
+  "gallery": [],
+  "translations": {
+    "en": { "title": "", "shortDescription": "", "description": "", "location": "" },
+    "fr": { "title": "", "shortDescription": "", "description": "", "location": "" }
+  },
+  "published": false
+}

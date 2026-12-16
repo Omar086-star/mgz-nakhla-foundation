@@ -1,0 +1,10 @@
+{
+  "name": "اسم الشريك المعتمد",
+  "logo": "/images/partners/partner.webp",
+  "url": "",
+  "translations": {
+    "en": { "name": "" },
+    "fr": { "name": "" }
+  },
+  "published": false
+}
